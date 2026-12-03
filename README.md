@@ -44,13 +44,13 @@ also a work in progress
 <!-- WEATHER_START -->
 ☁️Currently in Calgary:
 
-The temperature is  **-3°C, *Clear ***
+The temperature is  **-2°C, *Cloudy ***
 
-Sunrise: ***9:19 AM***,         Sunset: **5:32 PM**
+Sunrise: ***9:20 AM***,         Sunset: **5:31 PM**
 
-Day length: **8 hours, 13 minutes**
+Day length: **8 hours, 11 minutes**
 
-> Last updated at 6:16 AM CST
+> Last updated at 10:19 AM CST
 <!-- WEATHER_END -->
 This updates automatically!
 <!-- weather data source: https://weatherstack.com/dashboard -->
