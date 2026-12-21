@@ -46,11 +46,11 @@ also a work in progress
 
 The temperature is  **-8°C, *Overcast ***
 
-Sunrise: ***9:36 AM***,         Sunset: **5:31 PM**
+Sunrise: ***9:37 AM***,         Sunset: **5:31 PM**
 
 Day length: **7 hours, 54 minutes**
 
-> Last updated at 12:10 PM CST
+> Last updated at 6:55 PM CST
 <!-- WEATHER_END -->
 This updates automatically!
 <!-- weather data source: https://weatherstack.com/dashboard -->
