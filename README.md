@@ -46,11 +46,11 @@ also a work in progress
 
 The temperature is  **-4°C, *Cloudy ***
 
-Sunrise: ***9:38 AM***,         Sunset: **5:34 PM**
+Sunrise: ***9:39 AM***,         Sunset: **5:34 PM**
 
 Day length: **7 hours, 55 minutes**
 
-> Last updated at 1:35 PM CST
+> Last updated at 8:02 PM CST
 <!-- WEATHER_END -->
 This updates automatically!
 <!-- weather data source: https://weatherstack.com/dashboard -->
